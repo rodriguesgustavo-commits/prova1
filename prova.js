@@ -14,18 +14,41 @@ Para enviar a atividade, poste o código no GitHub de algum integrante da dupla 
 
 /* 4) (1,5 p) Crie um laço de repetição que conta de 0 até -10 */
  
-let nome1 = "Gustavo Rodrigues" 
-let altura1 = "1.73"
-let serie1 = "2"
-let turma1 = "DS B"
+const nome1 = "Gustavo Rodrigues" 
+const altura1 = "1.74"
+const serie1 = "2°ano"
+const turma1 = "DS B"
 
-let nome2 = "Leonardo Paglia"
-let altura2 = "1.75"
-let serie2 = "2"
-let turma2 = "DS B"
-console.log("Olá, meu nome é " + nome1 + "! Possuo " + altura1 + "estudo na " + serie1 + "da turma " + turma1 + "!" )
-console.log("Olá, meu nome é " + nome2 + "! Possuo " + altura2 + "estudo na " + serie2 + "da turma " + turma2 + "!")
+console.log("Olá, meu nome é " + nome1 + "! Tenho " + altura1 + "estudo no " + serie1 + "da turma " + turma1 + "!" )
 
-const esporte = "voleibol", "xadrez" ,tenis de mesa 
+const nome2 = "Leonardo Paglia"
+const altura2 = "1.75"
+const serie2 = "2°ano"
+const turma2 = "DS B"
+
+console.log("Olá, meu nome é " + nome2 + "! Tenho " + altura2 + "estudo no " + serie2 + "da turma " + turma2 + "!")
+
+/* 2) Lista de Esportes com Laço de Repetição */
+const esportes1 = ["Futebol", "Tênis de mesa", "Vôlei"]
+
+console.log("Esportes favoritos de nome1:")
+esportes1.forEach(esporte => {
+    console.log("- (esporte)")
+})
+
+/* 3) Condição de Altura (Comparação com Professor Patrick - 1.73) */
+const alturaProfessor = 1.73;
+
+if (altura1 > alturaProfessor) {
+    console.log("(altura1) é mais alto que o Professor Patrick.")
+} else {
+    console.log("(nome1), é mais baixo ou tem a mesma altura que o Professor Patrick.")
+}
+
+/* 4) Laço de repetição de 0 até -10 */
+console.log("Contagem de 0 até -10:");
+for (let i = 0; i >= -10; i--) {
+    console.log(i);
+}
 
 
